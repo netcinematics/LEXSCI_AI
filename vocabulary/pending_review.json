@@ -1,0 +1,22 @@
+{
+    "Prompting": {
+        "target_concept": "Prompting",
+        "status": "EXACTIFIED",
+        "ontological_anchor": "The injection of structured noise or constraint into a stochastic system to collapse probability towards a desired outcome.",
+        "misnomer_correction": "Commonly mistaken for 'Asking' or 'Commanding'. It is neither. It is 'Conditioning'.",
+        "lexical_bitz": [
+            "BIT_01: CTX_INIT (Context Initialization - Setting the boundaries of the latent space)",
+            "BIT_02: VEC_DIRECT (Vector Directionality - Pointing the mechanism towards a semantic cluster)",
+            "BIT_03: OUT_CONST (Output Constraint - Limiting the format of the generation)"
+        ],
+        "ai_definition": "PROCESS(Input_State) -> CONDITION(Latent_Probability_Distribution) -> GENERATE(Token_Sequence)",
+        "related_concepts": [
+            "Hyperparameter",
+            "In-Context Learning",
+            "Seed_State"
+        ],
+        "confidence_score": 0.98,
+        "timestamp": "2025-12-04T12:22:21",
+        "version": "LEXSCI_v1"
+    }
+}
