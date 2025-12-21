@@ -110,7 +110,7 @@ class LexSciMechanism:
             
             # Add metadata
             data['timestamp'] = datetime.datetime.now().isoformat()
-            data['version'] = "LEXSCI_v2.0"
+            data['version'] = "LEXSCI_v1"
             return data
         except Exception as e:
             logger.error(f"Exactification failed: {e}")
